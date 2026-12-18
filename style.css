@@ -205,8 +205,8 @@ button:active { transform: scale(.97); }
 .tiles div:nth-child(n+7) { width: 252px; left: -78px; }
 .tiles img { position: absolute; bottom: 0; right: 0; }
 .tiles span { position: relative; white-space: nowrap; }
-aside { width: 373px; padding: 18px 30px; font-size: 16px; line-height: 20px; }
-aside strong { font-size: 24px; line-height: 31px; }
+.catalog aside { width: 373px; padding: 18px 30px; font-size: 16px; line-height: 20px; }
+.catalog aside strong { font-size: 24px; line-height: 31px; }
 .services { display: flex; margin: 16px 0; height: 114px; text-align: center; }
 .services div { flex: 1; }
 .services img { margin: 0 auto 6px; }
@@ -220,4 +220,30 @@ article > div:first-of-type { padding-top: 323px; margin-bottom: 3px; }
 @media (prefers-reduced-motion: reduce) {
   .controls button { animation: none; }
 }
+.thought {
+  position: fixed;
+  top: 100px;
+  right: max(20px, calc(50% - 514px));
+  width: min(354px, 94vw);
+  padding: 18px 36px 18px 20px;
+  background: #fff;
+  color: #242424;
+  border: 1px solid #00aaed;
+  border-radius: 6px;
+  box-shadow: 0 8px 32px #14284629;
+  font: 16px/1.4 Arimo, Arial, sans-serif;
+}
+.thought.future {
+  top: clamp(52px, 4.4vw, 105px);
+  right: max(6.7vw, calc(50% - 1027px));
+  width: min(390px, 94vw);
+  font-family: Onest, Arial, sans-serif;
+  border: 0;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px #34114330;
+}
+.thought strong { font-size: 18px; }
+.thought p { margin: 6px 0 0; }
+.thought button { position: absolute; top: 5px; right: 6px; width: 32px; height: 32px; font-size: 22px; color: #666; }
+.thought a:not([hidden]) { display: inline-block; margin-top: 12px; color: #0069bb; font-weight: bold; }
 
